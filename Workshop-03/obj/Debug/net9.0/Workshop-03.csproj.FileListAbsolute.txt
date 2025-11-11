@@ -1,0 +1,14 @@
+C:\Users\Ripple\source\repos\Workshop-03\Workshop-03\bin\Debug\net9.0\Workshop-03.exe
+C:\Users\Ripple\source\repos\Workshop-03\Workshop-03\bin\Debug\net9.0\Workshop-03.deps.json
+C:\Users\Ripple\source\repos\Workshop-03\Workshop-03\bin\Debug\net9.0\Workshop-03.runtimeconfig.json
+C:\Users\Ripple\source\repos\Workshop-03\Workshop-03\bin\Debug\net9.0\Workshop-03.dll
+C:\Users\Ripple\source\repos\Workshop-03\Workshop-03\bin\Debug\net9.0\Workshop-03.pdb
+C:\Users\Ripple\source\repos\Workshop-03\Workshop-03\obj\Debug\net9.0\Workshop-03.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ripple\source\repos\Workshop-03\Workshop-03\obj\Debug\net9.0\Workshop-03.AssemblyInfoInputs.cache
+C:\Users\Ripple\source\repos\Workshop-03\Workshop-03\obj\Debug\net9.0\Workshop-03.AssemblyInfo.cs
+C:\Users\Ripple\source\repos\Workshop-03\Workshop-03\obj\Debug\net9.0\Workshop-03.csproj.CoreCompileInputs.cache
+C:\Users\Ripple\source\repos\Workshop-03\Workshop-03\obj\Debug\net9.0\Workshop-03.dll
+C:\Users\Ripple\source\repos\Workshop-03\Workshop-03\obj\Debug\net9.0\refint\Workshop-03.dll
+C:\Users\Ripple\source\repos\Workshop-03\Workshop-03\obj\Debug\net9.0\Workshop-03.pdb
+C:\Users\Ripple\source\repos\Workshop-03\Workshop-03\obj\Debug\net9.0\Workshop-03.genruntimeconfig.cache
+C:\Users\Ripple\source\repos\Workshop-03\Workshop-03\obj\Debug\net9.0\ref\Workshop-03.dll
